@@ -1,0 +1,214 @@
+section {
+	/*border: 3px solid black;*/
+}
+
+.main {
+	background: gray;
+	width: 70vw;
+	height: 100vh;
+	position: absolute;
+	bottom: 0;
+	left: 15vw;
+	border-radius: 100px;
+}
+
+.mac {
+	background: #434451;
+	width: 70%;
+	height: 85%;
+	position: absolute;
+	bottom: 10%;
+	left: 5%;
+	border-radius: 20px;
+	box-shadow: 5px 10px 15px rgba(0, 0, 0, 0.5);
+	color: white;
+}
+
+.file {
+	background: white;
+	width: 70%;
+	height: 75%;
+	position: absolute;
+	bottom: 10%;
+	right: 10%;
+	border-radius: 5px;
+	opacity: 0.7;
+	box-shadow: 5px 10px 15px rgba(0, 0, 0, 0.3);
+}
+
+.side1 {
+	background: lightgray;
+	width: 15vw;
+	height: 40vh;
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	/*border: 3px double black;*/
+	border-radius: 50px 20px 20px 50px;
+}
+
+.comb {
+	background: skyblue;
+	width: 50%;
+	height: 120%;
+	position: absolute;
+	bottom: 2%;
+	right: 20%;
+	border-radius: 10px;
+	transform: rotate(-10deg);
+	background-image: repeating-linear-gradient(
+    to bottom,
+    transparent,
+    transparent 4px,
+    rgba(0, 0, 0, 0.5) 4px,
+    rgba(0, 0, 0, 0.1) 5px
+  );
+}
+
+.airpods {
+	background: white;
+	width: 90%;
+	height: 40%;
+	position: absolute;
+	bottom: 2%;
+	left: 1%;
+	border-radius: 50px;
+}
+
+.line {
+	border: none;
+	border-top: 2px solid #ccc; 
+	position: absolute;
+	width: 100%;
+	left: 0;
+	top: 35%; 
+	margin: 0;
+}
+
+.side2 {
+	background: lightgray;
+	width: 15vw;
+	height: 40vh;
+	position: absolute;
+	bottom: 0;
+	left: 85vw;
+	border-radius: 20px;
+	border-radius: 20px 50px 50px 20px;
+}
+
+.card {
+	background: #434451;
+	width: 70%;
+	height: 80%;
+	position: absolute;
+	bottom: 2%;
+	right: 1%;
+	border-radius: 10px;
+	color: white;
+}
+
+.pocket1 {
+	background: #A5A5A5;
+	width: 70vw;
+	height: 65vh;
+	position: absolute;
+	bottom: 0;
+	left: 15vw;
+	border-radius: 70px;
+	box-shadow: ;
+	opacity: 0.9;
+}
+
+.glasses {
+	background: #C39C4E;
+	width: 25%;
+	height: 65%;
+	position: absolute;
+	left: 40%;
+	bottom: 15%;
+	border-radius: 35px;
+	box-shadow: 5px 10px 15px rgba(0, 0, 0, 0.5);
+}
+
+.hand {
+	background: white;
+	width: 15%;
+	height: 45%;
+	position: absolute;
+	left: 15%;
+	bottom: 25%;
+	transform: rotate(15deg);
+	z-index: 1;
+	border-radius: 5px 5px 30px 30px;
+}
+
+.line2 {
+	border: none;
+	border-top: 2px solid #ccc; 
+	position: absolute;
+	width: 100%;
+	height: 15%;
+	left: 0;
+	top:8%; 
+	margin: 0;
+}
+
+.pen1 {
+	background: orange;
+	width: 4%;
+	height: 60%;
+	position: absolute;
+	right: 15%;
+	bottom: 25%;
+	border-radius: 10px;
+}
+
+.pen2 {
+	background: black;
+	width: 3%;
+	height: 55%;
+	position: absolute;
+	right: 20%;
+	bottom: 25%;
+	border-radius: 5px;
+	color: white;
+}
+
+.pen3 {
+	background: white;
+	width: 5%;
+	height: 60%;
+	position: absolute;
+	right: 25%;
+	bottom: 25%;
+	border-radius: 20px;
+	background: linear-gradient(to bottom, #FFD06F 25%, white 25%);
+}
+
+.pocket2 {
+	background: #D2D2D2;
+	width: 60vw;
+	height: 30vh;
+	position: absolute;
+	left: 20vw;
+	bottom: 2vh;
+	border-radius: 50px;
+	opacity: 0.8;
+}
+
+.charger {
+	width: 80%;
+	height: 40%;
+	border: 10px solid white; 
+	border-right: none;
+	border-radius: 100px 0 0 100px;
+	position: absolute;
+	bottom: 20%;
+	left: 10%;
+	transform: rotate(-5deg);
+}
+
+article {
+	display: flex;
+	justify-content: center;
+}
